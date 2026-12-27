@@ -5,8 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bio Metric Index Calculator</title>
     <link rel="icon" type="image/x-icon" href="icon.webp">
+    <link rel="stylesheet" href="style.css"> 
 </head>
 <body>
-    
+    <div class="container">
+        <h1 class="heading">Bio Metric Index (BMI) Calculator</h1>
+        Your Height (CM): <input type="number" class="input" id="height" value="180" placeholder="Enter your height in cm">
+        Your Weight (KG): <input type="number" class="input" id="weight" value="70" placeholder="Enter your weight in kg">
+        <button class="btn" id="btn">Calculate BMI</button>
+        <input type="text" class="input" id="bmi-result" disabled placeholder="Your BMI will appear here">
+        <h4 id="info-text">Weight Condition: <span id="weight-condition">-</span></h4>
+    </div>
 </body>
 </html>
